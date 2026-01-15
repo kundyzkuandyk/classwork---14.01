@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | [Challenge Name Here]</title>
+
+ 
+  <style>
+    
+  </style>
+</head>
+<body class="bg-gray-800 text-white flex flex-col gap-[30px]">
+  <div class="top-s flex  justify-center ">
+<div class="top flex md:justify-between items-center md:items-start md:w-[90%] md:flex-row flex-col">
+  <div class="left-top flex flex-col md:items-start items-center">
+  <h1 class="font-bold text-2xl">Social Media Dashboard</h1>
+  <p class="text-gray-400">Total Followers: 23,004</p></div>
+
+  <span class="right-top font-bold ">Dark Mode</span>
+</div></div>
+  
+<div class="big-cards md:grid md:grid-cols-4 gap-[100px] md:gap-[20px] flex flex-col pl-[100px] w-[500px] md:w-[95%] md:pl-[80px] md:h-[220px]">
+  <div class="big-card bg-gray-700 col-start-1 col-end-2 flex flex-col items-center pt-[20px] border-t-4 border-blue-800 h-[220px]">
+    <div class="img-p-big flex gap-[10px] text-gray-300">
+    <img src="images/icon-facebook.svg" class="img-big size-[20px]">
+    <p>@nathanf</p></div>
+    <h2 class="font-bold text-6xl pt-[20px] pb-[5px]">1987</h2>
+    <p class="text-gray-300">F O L L O W E R S</p>
+    <span class="text-sm pt-[30px] text-green-500">-12 Today</span>
+  </div>
+
+  <div class="big-card  bg-gray-700 col-start-2 col-end-3 flex flex-col items-center pt-[20px] border-t-4 border-blue-400 h-[220px]">
+    <div class="img-p-big flex gap-[10px] text-gray-300">
+    <img src="images/icon-twitter.svg" class="img-big size-[20px]">
+    <p>@nathanf</p></div>
+    <h2 class="font-bold text-6xl pt-[20px] pb-[5px]">1044</h2>
+    <p class="text-gray-300">F O L L O W E R S</p>
+    <span class="text-sm pt-[30px] text-green-500">-99 Today</span>
+  </div>
+
+  <div class="big-card  bg-gray-700 col-start-3 col-end-4 flex flex-col items-center pt-[20px] border-t-4 border-orange-500 h-[220px]" >
+    <div class="img-p-big flex gap-[10px] text-gray-300">
+    <img src="images/icon-instagram.svg" class="img-big size-[20px]">
+    <p>@nathanf</p></div>
+    <h2 class="font-bold text-6xl pt-[20px] pb-[5px]">11k</h2>
+    <p class="text-gray-300">F O L L O W E R S</p>
+    <span class="text-sm pt-[30px] text-green-500">-1099 Today</span>
+  </div>
+  <div class="big-card  bg-gray-700 col-start-4 col-end-5 flex flex-col items-center pt-[20px] border-t-4 border-red-700 h-[220px]">
+    <div class="img-p-big flex gap-[10px] text-gray-300">
+    <img src="images/icon-youtube.svg" class="img-big size-[20px]">
+    <p>@nathanf</p></div>
+    <h2 class="font-bold text-6xl pt-[20px] pb-[5px]">8239</h2>
+    <p class="text-gray-300">F O L L O W E R S</p>
+    <span class="text-sm pt-[30px] text-green-500">-144 Today</span>
+  </div>
+</div>
+
+ <span class="head-small font-bold text-2xl md:pl-[80px] pl-[100px]"> Overview - Today</span>
+<div class="small-cards md:grid md:grid-cols-4 md:grid-rows-2 w-[500px] md:w-[95%] pl-[100px] md:pl-[80px] flex flex-col gap-[30px]">
+  <div class="small-card col-start-1 col-end-2 row-start-1 row-end-2 flex flex-col bg-gray-700 p-[30px] gap-[20px]">
+    <div class="p-img flex justify-between">
+    <p>Page Views</p>
+    <img src="images/icon-facebook.svg" class="img size-[20px]"></div>
+    <div class="h3-dev flex justify-between">
+    <h3 class="font-bold text-2xl">87</h3>
+    <dev class="text-green-600">-3%</dev></div>
+  </div>
+  <div class="small-card col-start-1 col-end-2 row-start-2 row-end-3 flex flex-col bg-gray-700 p-[30px] gap-[20px]">
+    <div class="p-img flex justify-between">
+    <p>Retweets</p>
+    <img src="images/icon-twitter.svg" class="img size-[20px]"></div>
+    <div class="h3-dev flex justify-between">
+    <h3 class="font-bold text-2xl">117</h3>
+    <dev class="text-green-600">-303%</dev></div>
+  </div>
+  <div class="small-card col-start-2 col-end-3 row-start-1 row-end-2 flex flex-col bg-gray-700 p-[30px] gap-[20px]">
+    <div class="p-img flex justify-between">
+    <p>Likes</p>
+    <img src="images/icon-facebook.svg" class="img size-[20px]"></div>
+    <div class="h3-dev flex justify-between">
+    <h3 class="font-bold text-2xl">52</h3>
+    <dev class="text-red-600">-2%</dev></div>
+  </div>
+  <div class="small-card col-start-2 col-end-3 row-start-2 row-end-3 flex flex-col bg-gray-700 p-[30px] gap-[20px]">
+    <div class="p-img flex justify-between">
+    <p>Likes</p>
+    <img src="images/icon-twitter.svg" class="img size-[20px]"></div>
+    <div class="h3-dev flex justify-between">
+    <h3 class="font-bold text-2xl">507</h3>
+    <dev class="text-green-600">-553%</dev></div>
+  </div>
+  <div class="small-card col-start-3 col-end-4 row-start-1 row-end-2 flex flex-col bg-gray-700 p-[30px] gap-[20px]">
+    <div class="p-img flex justify-between">
+    <p>Likes</p>
+    <img src="images/icon-instagram.svg" class="img size-[20px]"></div>
+    <div class="h3-dev flex justify-between">
+    <h3 class="font-bold text-2xl">5462</h3>
+    <dev class="text-green-600">-2257%</dev></div>
+  </div>
+  <div class="small-card col-start-3 col-end-4 row-start-2 row-end-3 flex flex-col bg-gray-700 p-[30px] gap-[20px]">
+    <div class="p-img flex justify-between">
+    <p>Likes</p>
+    <img src="images/icon-youtube.svg" class="img size-[20px]"></div>
+    <div class="h3-dev flex justify-between">
+    <h3 class="font-bold text-2xl">87</h3>
+    <dev class="text-red-600">-19%</dev></div>
+  </div>
+  <div class="small-card col-start-4 col-end-5 row-start-1 row-end-2 flex flex-col bg-gray-700 p-[30px] gap-[20px]">
+    <div class="p-img flex justify-between">
+    <p>Profile Views</p>
+    <img src="images/icon-instagram.svg" class="img size-[20px]"></div>
+    <div class="h3-dev flex justify-between">
+    <h3 class="font-bold text-2xl">52k</h3>
+    <dev class="text-green-600">-1375%</dev></div>
+  </div>
+  <div class="small-card col-start-4 col-end-5 row-start-2 row-end-3 flex flex-col bg-gray-700 p-[30px] gap-[20px]">
+    <div class="p-img flex justify-between">
+    <p>Total Views</p>
+    <img src="images/icon-youtube.svg" class="img size-[20px]"></div>
+    <div class="h3-dev flex justify-between">
+    <h3 class="font-bold text-2xl">1407</h3>
+    <dev class="text-red-600">-12%</dev></div>
+  </div>
+  </div>
+  
+</body>
+</html>
